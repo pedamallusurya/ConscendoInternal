@@ -1,0 +1,47 @@
+.topbar {
+    background: linear-gradient(90deg, #002d72, #0045a5);
+    padding: 10px 20px;
+    color: white;
+}
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    align-items: center;
+}
+.logo-container {
+    display: flex;
+    justify-content: center;   /* centers horizontally */
+    align-items: center;       /* centers vertically */
+}
+.brand-text {
+    font-size: 18px;
+    font-weight: 600;
+}
+.muted {
+    font-weight: normal;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.signout-btn {
+    background: none;
+    border: 1px solid white;
+    padding: 6px 12px;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}

@@ -1,0 +1,25 @@
+.footer {
+    background: #0b1e3d;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.footer-links a {
+    cursor: pointer;
+}
+
+.disclaimer {
+    font-size: 12px;
+    opacity: 0.8;
+    width: 70%;
+    margin: auto;
+}

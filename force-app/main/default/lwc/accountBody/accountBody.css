@@ -1,0 +1,50 @@
+.body-container {
+    text-align: center;
+    padding: 40px;
+}
+
+.green-check {
+    --sds-c-icon-color-foreground-default:#0af30ad0;
+	-ms-scrollbar-shadow-color: rgb(245, 76, 9);
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+}
+
+.debit-card {
+    width: 260px;
+}
+
+.details {
+    text-align: left;
+}
+
+.details-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    margin-bottom: 10px;
+}
